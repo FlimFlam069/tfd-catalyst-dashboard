@@ -1,12 +1,11 @@
 {
-  "checked_at": "2026-11-29T10:57:27.145231+00:00",
-  "github_run_id": "46254815256",
-  "github_run_number": "470",
+  "checked_at": "2026-11-29T19:11:51.180100+00:00",
+  "github_run_id": "46299512370",
+  "github_run_number": "471",
   "github_event": "schedule",
   "version": "2.0.0",
-  "status": "rescue_dispatched",
-  "detail": "The last GitHub research run started 181 minutes ago, beyond the 60-minute scheduler check limit; this alone does not mean in-game research stopped. A new check was requested on Nov 29, 2026 at 05:57 AM EST and is expected to be completed on Nov 29, 2026 at 06:07 AM EST (estimated). Its result is currently pending. GitHub queue delays may extend the estimated completion time.",
-  "classification": "scheduler_gap",
-  "expected_completion_at": "2026-11-29T11:07:29.452147+00:00",
+  "status": "healthy",
+  "detail": "Research scheduler and live status are current",
+  "classification": "healthy",
   "last_dispatch_at": "2026-11-29T10:57:29.452147+00:00"
 }
