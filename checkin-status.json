@@ -1,13 +1,13 @@
 {
   "status": "verified_claimed",
-  "checked_at": "2026-12-01T19:29:13.296677-05:00",
-  "last_verified_claim_at": "2026-12-01T17:38:25.034478-05:00",
+  "checked_at": "2026-12-02T08:28:17.825127-05:00",
+  "last_verified_claim_at": "2026-12-02T08:28:17.825127-05:00",
   "claim_source": "automation",
-  "detail": "Daily Companion check-in reward was claimed by the automation and remains verified received.",
-  "check_mode": "heavy_0355",
+  "detail": "Daily Companion check-in reward was claimed by the automation and verified received.",
+  "check_mode": "noon_fallback",
   "alert_stage": null,
-  "github_run_id": "46779244916",
-  "github_run_number": "482",
+  "github_run_id": "46891773065",
+  "github_run_number": "483",
   "github_event": "schedule",
   "job_status": "success"
 }
