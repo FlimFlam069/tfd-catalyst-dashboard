@@ -1,13 +1,13 @@
 {
-  "status": "verified_claimed",
-  "checked_at": "2026-12-09T14:28:57.670228-05:00",
+  "status": "server_maintenance",
+  "checked_at": "2026-12-10T00:42:15.025200-05:00",
   "last_verified_claim_at": "2026-12-09T07:46:36.106928-05:00",
   "claim_source": "automation",
-  "detail": "Daily Companion check-in reward was claimed by the automation and remains verified received.",
-  "check_mode": "heavy_0355",
+  "detail": "Companion maintenance: check-in deferred; repeated maintenance alerts suppressed. The next scheduled check will retry.",
+  "check_mode": "regular_7h",
   "alert_stage": null,
-  "github_run_id": "48386364234",
-  "github_run_number": "511",
+  "github_run_id": "48481524764",
+  "github_run_number": "512",
   "github_event": "schedule",
   "job_status": "success"
 }
