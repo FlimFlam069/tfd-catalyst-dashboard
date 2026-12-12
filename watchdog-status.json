@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-12T02:51:06.864554+00:00",
-  "github_run_id": "48921640813",
-  "github_run_number": "496",
+  "checked_at": "2026-12-12T17:59:30.144001+00:00",
+  "github_run_id": "49007107530",
+  "github_run_number": "497",
   "github_event": "schedule",
   "version": "2.0.0",
   "status": "rescue_dispatched",
-  "detail": "The last GitHub research run started 132 minutes ago, beyond the 60-minute scheduler check limit; this alone does not mean in-game research stopped. A new check was requested on Dec 11, 2026 at 09:51 PM EST and is expected to be completed on Dec 11, 2026 at 10:01 PM EST (estimated). Its result is currently pending. GitHub queue delays may extend the estimated completion time.",
+  "detail": "The last GitHub research run started 162 minutes ago, beyond the 60-minute scheduler check limit; this alone does not mean in-game research stopped. A new check was requested on Dec 12, 2026 at 12:59 PM EST and is expected to be completed on Dec 12, 2026 at 01:09 PM EST (estimated). Its result is currently pending. GitHub queue delays may extend the estimated completion time.",
   "classification": "scheduler_gap",
-  "expected_completion_at": "2026-12-12T03:01:08.993466+00:00",
-  "last_dispatch_at": "2026-12-12T02:51:08.993466+00:00"
+  "expected_completion_at": "2026-12-12T18:09:32.127253+00:00",
+  "last_dispatch_at": "2026-12-12T17:59:32.127253+00:00"
 }
